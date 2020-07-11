@@ -11,3 +11,5 @@ e esta forma, construimos programas que sirven para probar nuestros módulos, y 
 
 
 ![](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_eclipse.gif)
+
+![](http://www.jtech.ua.es/j2ee/publico/lja-2012-13/imagenes/herramientas/junit_eclipse1.gif)
